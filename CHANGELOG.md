@@ -4,6 +4,12 @@ Newest first; one entry per publish wave. Auto-appended by the repo's
 `scripts/publish` (release train). Machine-readable mirror: `releases.json`.
 
 <!-- waves -->
+## 2026-12-04 23:45 UTC
+
+- `neurealroblox/ui-dialogue@0.1.1`
+
+ui-dialogue 0.1.1: choices = { style = plate, width = longest, maxWidth, keys, accent } (square-cornered rows as wide as the longest, the 1-9 key at the left, per-row colours and icons), nameplate = { title, ornament }, and a choice menu that scrolls instead of running off a phone held flat. Defaults keep 0.1.0's look.
+
 ## 2026-10-23 00:45 UTC
 
 - `neurealroblox/ui-results@0.4.3`
